@@ -1,0 +1,88 @@
+Networking, services, logs
+
+✅ 1. Linux Networking Basics (Must Know for DevOps)
+
+1.1 Check IP address
+ip addr show
+or 
+ip a
+
+1.2 Check network routes
+ip route
+
+
+kay 
+
+1.3 Test connectivity
+ping google.com
+curl -I https://google.com
+
+1.4 Check DNS
+cat /etc/resolv.conf
+nslookup google.com
+dig google.com
+
+
+1.5 Check open ports
+ss -tulnp
+
+t -> TCP
+u -> UDP
+l -> listening
+n -> show numbers
+p -> show process
+Example output shows:
+which service is listening
+on which port
+
+
+
+✅ 2. Services (systemd)
+Linux (Ubuntu, CentOS, Amazon Linux, etc.) use systemd to manage services.
+
+2.1 Check service status
+systemctl status nginx
+
+
+2.2 Start a service
+sudo systemctl start nginx
+
+2.3 Stop a service
+sudo systemctl stop nginx
+
+2.4 Restart
+sudo systemctl restart nginx
+
+2.5 Enable service on boot
+sudo systemctl enable nginx
+
+2.6 Disable service
+sudo systemctl disable nginx
+
+
+✅ 3. Logs (Syslog, journalctl)
+
+3.1 Check system logs
+Modern Linux = logs stored in journal
+journalctl
+
+
+3.2 Check logs by service
+journalctl -u nginx
+
+3.3 Follow logs live (tail)
+journalctl -u nginx -f
+
+3.4 Logs by time
+journalctl --since "2 hours ago"
+journalctl --since "2025-11-25 09:00"
+
+
+3.5 Check kernel logs
+dmesg
+
+
+
+
+
+

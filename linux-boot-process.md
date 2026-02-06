@@ -69,4 +69,35 @@ Key concepts:
 
 - MBR: max 2TB disk support, 4 primary partitions.
 
-- GPT: supports large disks, 128 partitions, used with UEFI. 
+- GPT: supports large disks, 128 partitions, used with UEFI.
+
+✔ Scenario 1: Permission denied while running script
+Solution: chmod +x script.sh
+
+✔ Scenario 2: Nginx can't read index.html
+Solution: 
+sudo chown -R www-data:www-data /var/www/html
+chmod -R 755 /var/www/html
+✔ Scenario 3: Docker requires sudo
+sudo usermod -aG docker atta
+✔ Scenario 4: CI/CD pipeline fails to write files
+chmod -R 777 build/
+
+
+1️⃣ Create a user:
+sudo adduser testuser
+sudo usermod -aG docker testuser
+2️⃣ Create files and change ownership:
+touch file1
+sudo chown testuser file1
+3️⃣ Set permissions:
+chmod 755 script.sh
+chmod 644 notes.txt
+
+4️⃣ Use sticky bit
+chmod +t myfolder
+
+5️⃣ SetGID:chmod g+s shared
+
+
+ 
