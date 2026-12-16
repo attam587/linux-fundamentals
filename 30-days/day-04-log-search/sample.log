@@ -1,0 +1,14 @@
+Dec 16 08:01:12 web01 sshd[1201]: Failed password for invalid user admin from 203.0.113.5 port 52110 ssh2
+Dec 16 08:01:15 web01 sshd[1201]: Failed password for invalid user admin from 203.0.113.5 port 52112 ssh2
+Dec 16 08:14:40 web01 CRON[1310]: (root) CMD (/usr/local/bin/backup.sh /var/www)
+Dec 16 08:45:03 web01 sshd[1402]: Accepted publickey for atta from 198.51.100.7 port 50022 ssh2
+Dec 16 09:02:51 web01 nginx[880]: [error] 880#880: *12 upstream timed out while reading response header
+Dec 16 09:03:10 web01 sshd[1500]: Failed password for root from 192.0.2.44 port 40100 ssh2
+Dec 16 09:03:12 web01 sshd[1500]: Failed password for root from 192.0.2.44 port 40102 ssh2
+Dec 16 09:03:14 web01 sshd[1500]: Failed password for root from 192.0.2.44 port 40104 ssh2
+Dec 16 09:30:00 web01 systemd[1]: Started Daily apt download activities.
+Dec 16 10:11:27 web01 nginx[880]: [error] 880#880: *57 connect() failed (111: Connection refused)
+Dec 16 10:12:02 web01 kernel: [ 9021.11] Out of memory: Killed process 2211 (java)
+Dec 16 10:20:45 web01 sshd[1622]: Failed password for invalid user test from 203.0.113.9 port 60001 ssh2
+Dec 16 11:05:33 web01 sshd[1700]: Accepted publickey for atta from 198.51.100.7 port 50100 ssh2
+Dec 16 11:40:19 web01 nginx[880]: [error] 880#880: *91 upstream timed out while reading response header

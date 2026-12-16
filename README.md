@@ -29,11 +29,11 @@ One small, practical script per day, each with its own README explaining what it
 ### Week 1: Basics
 | Day | Script | Skills |
 |---|---|---|
-| 01 | [ ] `system-info.sh`: hostname, OS, kernel, uptime, CPU, RAM, disk | command substitution, `uname`, `free`, `df` |
-| 02 | [ ] `disk-alert.sh`: warn when a mount is above X% | `df`, `awk`, conditionals |
-| 03 | [ ] `user-audit.sh`: list users, groups, sudoers, last logins | `/etc/passwd`, `getent`, `last` |
-| 04 | [ ] `log-search.sh`: search logs for a pattern, count by hour | `grep`, `sort`, `uniq -c` |
-| 05 | [ ] `backup.sh`: tar a folder with timestamp, keep last N | `tar`, `date`, `find -mtime` |
+| 01 | [x] `system-info.sh`: hostname, OS, kernel, uptime, CPU, RAM, disk | command substitution, `uname`, `free`, `df` |
+| 02 | [x] `disk-alert.sh`: warn when a mount is above X% | `df`, `awk`, conditionals |
+| 03 | [x] `backup.sh`: tar a folder with timestamp, delete backups older than N days | `tar`, `date`, `find -mtime`, `trap` |
+| 04 | [x] `log-search.sh`: search logs for a pattern, count by hour | `grep`, `sort`, `uniq -c` |
+| 05 | [ ] `user-audit.sh`: list users, groups, sudoers, last logins | `/etc/passwd`, `getent`, `last` |
 | 06 | [ ] `file-organizer.sh`: sort files into folders by extension | loops, parameter expansion |
 | 07 | [ ] Week 1 review: refactor + improve READMEs | |
 
@@ -74,4 +74,4 @@ One small, practical script per day, each with its own README explaining what it
 
 ## 📈 Progress
 
-**0 / 30 days completed**
+**4 / 30 days completed**
