@@ -33,7 +33,7 @@ One small, practical script per day, each with its own README explaining what it
 | 02 | [x] `disk-alert.sh`: warn when a mount is above X% | `df`, `awk`, conditionals |
 | 03 | [x] `backup.sh`: tar a folder with timestamp, delete backups older than N days | `tar`, `date`, `find -mtime`, `trap` |
 | 04 | [x] `log-search.sh`: search logs for a pattern, count by hour | `grep`, `sort`, `uniq -c` |
-| 05 | [ ] `user-audit.sh`: list users, groups, sudoers, last logins | `/etc/passwd`, `getent`, `last` |
+| 05 | [x] `user-audit.sh`: list users, groups, sudoers, last logins | `/etc/passwd`, `getent`, `last` |
 | 06 | [ ] `file-organizer.sh`: sort files into folders by extension | loops, parameter expansion |
 | 07 | [ ] Week 1 review: refactor + improve READMEs | |
 
@@ -74,4 +74,4 @@ One small, practical script per day, each with its own README explaining what it
 
 ## 📈 Progress
 
-**4 / 30 days completed**
+**5 / 30 days completed**
